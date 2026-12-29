@@ -35,6 +35,8 @@
 
 ## 安装github desktop，连接仓库
 
+下载地址:<https://central.github.com/deployments/desktop/desktop/latest/win32>
+
 file   ->  Add local repository ->选择文件夹路径
 
 <img src="assets/image-1798180529127.png" style="zoom:50%;" />
